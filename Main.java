@@ -1,3 +1,6 @@
+import cracker.HashCracker;
+import factory.HashCrackerFactory;
+
 public class Main {
     public static void main(String[] args) {
         if (args.length < 4) {

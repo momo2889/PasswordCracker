@@ -1,9 +1,10 @@
+package utils;
+
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 
-public interface HashCracker {
-    String crack(String hash);
-    default public String md5(String input) {
+public class Md5Utils {
+    public static String md5(String input) {
         try {
             MessageDigest md = MessageDigest.getInstance("MD5");
             byte[] array = md.digest(input.getBytes());
@@ -13,7 +14,6 @@ public interface HashCracker {
             }
             return sb.toString();
         } catch (NoSuchAlgorithmException e) {
-            // Handle error
             System.out.println("Erreur : " + e.getMessage());
         }
         return null;
