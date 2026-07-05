@@ -4,7 +4,7 @@ import utils.Md5Utils;
 
 public class BruteForceHashCracker implements HashCracker {
     public String crack(String hash) {
-        return generer("", 6, hash); // Générer des mots de longueur maximale 6
+        return generer("", 4, hash); // Générer des mots de longueur maximale 4
     }
 
     private String generer(String motEnCours, int longueurMax, String hash) {

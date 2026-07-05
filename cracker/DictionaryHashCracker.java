@@ -1,9 +1,7 @@
 package cracker;
-
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
-
 import utils.Md5Utils;
 
 public class DictionaryHashCracker implements HashCracker {
