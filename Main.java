@@ -6,7 +6,7 @@ public class Main {
         String type = null;
         String hash = null;
 
-        // Lecture des flags -m <methode> et -h <hash> (dans n'importe quel ordre)
+        // Lecture des options -m et -h
         for (int i = 0; i < args.length - 1; i++) {
             if (args[i].equals("-m")) {
                 type = args[i + 1];
@@ -25,12 +25,12 @@ public class Main {
             long debut = System.nanoTime();
             String result = cracker.crack(hash);
             double duree = (System.nanoTime() - debut) / 1e9;
-            System.out.println("Durée : " + duree + " secondes");
             if (result != null) {
                 System.out.println("Mot de passe trouvé : " + result);
             } else {
                 System.out.println("Mot de passe non trouvé.");
             }
+            System.out.printf("Durée : %.3f secondes%n", duree);
         } else {
             System.out.println("Type de cracker inconnu.");
         }

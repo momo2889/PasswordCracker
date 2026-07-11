@@ -12,7 +12,6 @@ public class HashCrackerFactory {
         if (type.equalsIgnoreCase("brute")) {
             return new BruteForceHashCracker();
         }
-        // Ajouter d'autres types de HashCracker si nécessaire
         return null;
     }
 }

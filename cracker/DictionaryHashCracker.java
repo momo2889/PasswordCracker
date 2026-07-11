@@ -10,10 +10,7 @@ public class DictionaryHashCracker implements HashCracker {
             BufferedReader br = new BufferedReader(new FileReader("ressources/dictionnaire.txt"));
             String ligne;
             while ((ligne = br.readLine()) != null) {
-                // on hache chaque mot du fichier
-                String hashedWord = Md5Utils.md5(ligne);
-                // on compare avec hash, si ça matche → on retourne le mot
-                if (hashedWord.equals(hash)) {
+                if (Md5Utils.md5(ligne).equals(hash)) {
                     br.close();
                     return ligne;
                 }
